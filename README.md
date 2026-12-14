@@ -41,7 +41,7 @@
 ### 🌐 Dónde encontrarme
 
 * **Blog & Proyectos:** [roccut.github.io](https://roccut.github.io)
-* **Contacto:** `tu-email@ejemplo.com`
+* **Contacto:** `roccutdev@proton.com`
 * 
 
 <!--
