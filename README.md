@@ -1,60 +1,36 @@
-### Hola, soy Geraldine Acevedo (`@roccut`) 👋
+# Hi, I'm Geral! 👋
 
-**Full-Stack & Frontend Web Developer** enfocada en aplicaciones web progresivas (PWAs), herramientas *offline-first* y APIs REST. Me interesa el desarrollo de software ligero, accesible y de bajo consumo de recursos.
+## About
 
----
+I'm a Communication student, data journalism enthusiast, and developer based in Buenos Aires Province, Argentina. I enjoy connecting public data audits and accessible web tools—often building and deploying directly from mobile.
 
-### 🚀 Proyectos destacados
+With a background in Java, Spring Boot, Angular, SQL, and frontend development, I like turning messy datasets and study workflows into clear articles and lightweight web apps.
 
-* **[`lectura-pdf`](https://roccut.github.io/lectura-pdf)** — Lector de PDF 100 % offline en el navegador con síntesis de voz local mediante modelos neuronales en WebAssembly (Piper TTS) y Pico CSS.
-* **[`cronograma`](https://roccut.github.io/cronograma/index.html)** — PWA instalable para gestión de horarios de cursada con persistencia en tiempo real en Firebase Firestore y soporte offline.
-* **[`mis-cuadernos-coloridos`](https://roccut.github.io/mis-cuadernos-coloridos)
-* ** — App web interactiva para maquetación de hojas de estudio y exportación vectorial/impresión A4.
-* **Blog técnico ([`roccut.github.io`](https://roccut.github.io))** — Sitio estático en Jekyll customizado con tema Dracula y tipografía Fira Code.
+## Languages & Tools
 
----
+- Java & Spring Boot
+- Python, Pandas & Google Colab
+- SQL / PostgreSQL
+- HTML, CSS & JavaScript
+- TypeScript / Angular
+- Git, GitHub Actions & Jenkins (CI/CD)
 
-### 🛠️ Stack & Herramientas
+## Focus & Skills
 
-**Frontend & Web**
-![HTML5](https://img.shields.io/badge/HTML5-282a36?style=flat-square&logo=html5&logoColor=ffb86c)
-![CSS3](https://img.shields.io/badge/CSS3-282a36?style=flat-square&logo=css3&logoColor=8be9fd)
-![JavaScript](https://img.shields.io/badge/JavaScript-282a36?style=flat-square&logo=javascript&logoColor=f1fa8c)
-![Angular](https://img.shields.io/badge/Angular-282a36?style=flat-square&logo=angular&logoColor=ff5555)
-![PWA](https://img.shields.io/badge/PWA-282a36?style=flat-square&logo=pwa&logoColor=bd93f9)
+- 📊 Data journalism & public dataset auditing (`datos.gob.ar`, INDEC, Google Colab, Datawrapper)
+- 🌐 Web apps & PWAs (GitHub Pages, Netlify, Render, Vercel)
+- 🗄️ REST APIs & cloud databases (Neon, Firebase)
+- ⚙️ CI/CD & automation (Jenkins, GitHub Actions)
+- 🔊 Accessibility & offline-friendly tools (e.g., `lectura-pdf`)
+- ✍️ Editorial writing & research workflows
 
-**Backend & Datos**
-![Java](https://img.shields.io/badge/Java-282a36?style=flat-square&logo=openjdk&logoColor=ff79c6)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-282a36?style=flat-square&logo=springboot&logoColor=50fa7b)
-![Hibernate](https://img.shields.io/badge/Hibernate-282a36?style=flat-square&logo=hibernate&logoColor=f1fa8c)
-![SQL](https://img.shields.io/badge/SQL-282a36?style=flat-square&logo=postgresql&logoColor=8be9fd)
-![Firebase](https://img.shields.io/badge/Firebase-282a36?style=flat-square&logo=firebase&logoColor=ffb86c)
+## Additional Information
 
-**Entorno & Despliegue**
-![Git](https://img.shields.io/badge/Git-282a36?style=flat-square&logo=git&logoColor=ff5555)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-282a36?style=flat-square&logo=github&logoColor=f8f8f2)
-![Netlify](https://img.shields.io/badge/Netlify-282a36?style=flat-square&logo=netlify&logoColor=50fa7b)
-![Jekyll](https://img.shields.io/badge/Jekyll-282a36?style=flat-square&logo=jekyll&logoColor=ff79c6)
+- 📓 I publish notes, experiments, and data stories on my blog (`roccut.github.io/blog`).
 
----
+## Get in Touch
 
-### 🌐 Dónde encontrarme
-
-* **Blog & Proyectos:** [roccut.github.io](https://roccut.github.io)
-* **Contacto:** `roccutdev@proton.com`
-* 
-
-<!--
-**RocCut/roccut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Blog & Portfolio:** `roccut.github.io/blog`
+  Read my articles, notes, and project write-ups.
+- **Email:** `roccutdev@proton.me`
+  Reach out for collaborations, data/editorial projects, or dev notes.
